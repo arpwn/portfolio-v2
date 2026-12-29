@@ -18,8 +18,8 @@ export const professionalWork = [
   {
     id: 'lynx', company: 'EY GDS', name: 'LYNX / TalentOps', experienceId: 'experience-ey',
     category: copy('Plataformas empresariales · React', 'Enterprise platforms · React'),
-    title: copy('Componentes para flujos de trabajo internos.', 'Components for internal workflows.'),
-    context: copy('LYNX permite a empleados de EY en Estados Unidos gestionar la aceptación de engagements. TalentOps reúne datos de talento.', 'LYNX enables EY employees in the United States to manage engagement acceptance. TalentOps brings together talent data.'),
+    title: copy('Prototipo para mejorar la aceptación de engagements.', 'Prototype for improving engagement acceptance.'),
+    context: copy('LYNX exploraba un proceso más claro, atendiendo riesgos y alcance en distintas etapas de una pursuit. TalentOps reúne datos de talento.', 'LYNX explored a clearer process, addressing risks and scope across stages of a pursuit. TalentOps brings together talent data.'),
     contribution: copy('Contribuí al mantenimiento de LYNX y a la refactorización de componentes con React, TypeScript y Fluent UI. En TalentOps trabajé con componentes, estado con Redux e integración de APIs.', 'I contributed to LYNX maintenance and component refactoring with React, TypeScript, and Fluent UI. In TalentOps, I worked on components, Redux state management, and API integration.'),
     tech: ['React', 'TypeScript', 'Fluent UI', 'Redux'],
   },
@@ -114,9 +114,9 @@ export const experience = [
     company: 'EY GDS',
     date: copy('MAR 2022 — MAR 2023', 'MAR 2022 — MAR 2023'),
     role: copy('Desarrollador Frontend / Ingeniero de Software', 'Frontend Developer / Software Engineer'),
-    description: copy('Plataformas empresariales de gestión de engagements y datos de talento, con colaboración internacional.', 'Enterprise engagement and talent data management platforms with international collaboration.'),
+    description: copy('Prototipo de aceptación de engagements y plataforma de datos de talento, con colaboración internacional.', 'An engagement acceptance prototype and a talent data platform, with international collaboration.'),
     points: [
-      copy('LYNX: mantenimiento de una plataforma utilizada por empleados de EY en Estados Unidos para gestionar la aceptación de engagements.', 'LYNX: maintenance of a platform used by EY employees in the United States to manage engagement acceptance.'),
+      copy('LYNX: mantenimiento de componentes en un prototipo que exploraba mejoras al proceso de aceptación de engagements.', 'LYNX: component maintenance on a prototype exploring improvements to the engagement acceptance process.'),
       copy('Refactorización y optimización de componentes con React, TypeScript y Fluent UI para mejorar rendimiento y mantenibilidad.', 'Refactored and optimized components with React, TypeScript, and Fluent UI to improve performance and maintainability.'),
       copy('TalentOps: componentes con React y TypeScript, gestión de estado con Redux e integración de APIs.', 'TalentOps: React and TypeScript components, Redux state management, and API integration.'),
     ],
