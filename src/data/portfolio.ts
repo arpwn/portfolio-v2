@@ -86,7 +86,7 @@ export const experience = [
   {
     id: 'experience-vml',
     company: 'VML',
-    date: copy('AGO 2026 — PRESENTE', 'AUG 2026 — PRESENT'),
+    date: copy('AGO 2026 — NOV 2026', 'AUG 2026 — NOV 2026'),
     role: copy('Web Publisher', 'Web Publisher'),
     description: copy('Publicación web y gestión de contenido para Ford con Adobe Experience Manager.', 'Web publishing and content management for Ford with Adobe Experience Manager.'),
     points: [
@@ -140,8 +140,8 @@ export const education = [
   {
     institution: 'TripleTen',
     program: copy('Bootcamp de Diseño UX/UI', 'UX/UI Design Bootcamp'),
-    date: copy('ABR 2026 — PRESENTE', 'APR 2026 — PRESENT'),
-    status: copy('En curso · Finalización prevista: noviembre de 2026', 'In progress · Expected completion: November 2026'),
+    date: copy('ABR 2026 — DIC 2026', 'APR 2026 — DEC 2026'),
+    status: copy('Completado en diciembre de 2026', 'Completed in December 2026'),
     description: copy('Wireframing, prototipado interactivo en Figma, pruebas de usabilidad con Maze y exploración visual con Excalidraw.', 'Wireframing, interactive prototyping in Figma, usability testing with Maze, and visual exploration with Excalidraw.'),
   },
   {
