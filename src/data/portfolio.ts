@@ -86,6 +86,7 @@ export const experience = [
   {
     id: 'experience-vml',
     company: 'VML',
+    logo: '/vml-logo.svg',
     date: copy('AGO 2026 — NOV 2026', 'AUG 2026 — NOV 2026'),
     role: copy('Web Publisher', 'Web Publisher'),
     description: copy('Publicación web y gestión de contenido para Ford con Adobe Experience Manager.', 'Web publishing and content management for Ford with Adobe Experience Manager.'),
@@ -99,6 +100,7 @@ export const experience = [
   {
     id: 'experience-imss',
     company: 'IMSS',
+    logo: '/imss-logo.svg',
     date: copy('AGO 2024 — SEP 2025', 'AUG 2024 — SEP 2025'),
     role: copy('Desarrollador Frontend', 'Frontend Developer'),
     description: copy('Aplicaciones institucionales con funcionalidades frontend en producción y alcance nacional.', 'Institutional applications with frontend features released to production and nationwide reach.'),
@@ -112,6 +114,7 @@ export const experience = [
   {
     id: 'experience-ey',
     company: 'EY GDS',
+    logo: '/ey-logo.svg',
     date: copy('MAR 2022 — MAR 2023', 'MAR 2022 — MAR 2023'),
     role: copy('Desarrollador Frontend / Ingeniero de Software', 'Frontend Developer / Software Engineer'),
     description: copy('Prototipo de aceptación de engagements y plataforma de datos de talento, con colaboración internacional.', 'An engagement acceptance prototype and a talent data platform, with international collaboration.'),
@@ -125,6 +128,7 @@ export const experience = [
   {
     id: 'experience-consorcio',
     company: 'Consorcio Jurídico',
+    logo: '/consorcio-juridico-logo.svg',
     date: copy('SEP 2020 — JUN 2021', 'SEP 2020 — JUN 2021'),
     role: copy('Desarrollador Frontend / Ingeniero de Software', 'Frontend Developer / Software Engineer'),
     description: copy('Interfaces web y móviles para la gestión de solicitudes internas.', 'Web and mobile interfaces for internal request management.'),

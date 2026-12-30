@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title>VML</title>
+  <rect width="128" height="128" rx="24" fill="#111014"/>
+  <path d="M17 34h11l12 38 12-38h10L44 95H36L17 34Zm49 0h10v44h26v9H66V34Z" fill="#fff"/>
+  <path d="m88 34 10 0 13 37-9 25-19-53h10l9 26 9-26h9L105 95h-8L88 34Z" fill="#a78bfa"/>
+</svg>
