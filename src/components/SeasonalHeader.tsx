@@ -27,7 +27,7 @@ export default function SeasonalHeader() {
       </Avatar>
 
       <h1 className="text-2xl text-sky-400 font-semibold relative z-10">
-        Armando Gtz
+        Armando Nery
       </h1>
 
       {/* Animación SOLO dentro del header */}

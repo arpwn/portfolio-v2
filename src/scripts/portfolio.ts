@@ -20,7 +20,7 @@ function updateLabels() {
   document.querySelector('#close-command')?.setAttribute('aria-label', en ? 'Close commands' : 'Cerrar comandos');
   document.querySelector('.back-top')?.setAttribute('aria-label', en ? 'Back to top' : 'Volver al inicio');
   document.querySelector('.hero-preview')?.setAttribute('aria-label', en ? 'RuleCheck — View project' : 'RuleCheck — Ver proyecto');
-  document.querySelector('.wordmark')?.setAttribute('aria-label', en ? 'Armando Gtz — Home' : 'Armando Gtz — Inicio');
+  document.querySelector('.wordmark')?.setAttribute('aria-label', en ? 'Armando Nery — Home' : 'Armando Nery — Inicio');
   document.querySelector('.main-nav')?.setAttribute('aria-label', en ? 'Main navigation' : 'Navegación principal');
   document.querySelector('#command-dialog nav')?.setAttribute('aria-label', en ? 'Commands' : 'Comandos');
   document.querySelector('.hero-footnote > a')?.setAttribute('aria-label', en ? 'Go to projects' : 'Ir a proyectos');
@@ -33,8 +33,8 @@ function updateLabels() {
       link.href = url.href;
     }
   });
-  document.title = 'Armando Gtz — Front-End Developer';
-  document.querySelector('meta[name="description"]')?.setAttribute('content', en ? "Armando Gutiérrez Nery's portfolio. Frontend development with React, Angular, and TypeScript. Projects, professional experience, and contact." : 'Portafolio de Armando Gutiérrez Nery. Desarrollo frontend con React, Angular y TypeScript. Proyectos, experiencia profesional y contacto.');
+  document.title = 'Armando Nery — Front-End Developer';
+  document.querySelector('meta[name="description"]')?.setAttribute('content', en ? "Armando Nery's portfolio. Frontend development with React, Angular, and TypeScript. Projects, professional experience, and contact." : 'Portafolio de Armando Nery. Desarrollo frontend con React, Angular y TypeScript. Proyectos, experiencia profesional y contacto.');
   document.querySelector('meta[name="theme-color"]')?.setAttribute('content', root.classList.contains('dark') ? '#111014' : '#f8f7fa');
 }
 updateLabels();

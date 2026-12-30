@@ -58,7 +58,7 @@ export default function SeasonalHeaderPro() {
         </Avatar>
 
         <h1 className="text-2xl font-semibold" style={{ color: "var(--header-name)" }}>
-          Armando Gtz
+          Armando Nery
         </h1>
       </div>
 
