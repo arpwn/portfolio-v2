@@ -41,6 +41,8 @@ body.portfolio { margin: 0; background: var(--page); color: var(--ink); font-fam
 .accent { color: var(--violet); }
 .hero-description { color: var(--subtle); font-size: 16px; max-width: 450px; line-height: 1.8; }
 .hero-credentials { color: var(--subtle); font-size: 11px; line-height: 1.8; max-width: 430px; margin: 18px 0 0; padding-left: 13px; border-left: 2px solid var(--violet); }
+.hero-availability { display: flex; align-items: center; gap: 9px; margin: 13px 0 0; color: var(--ink); font-size: 11px; font-weight: 550; }
+.availability-dot { width: 7px; height: 7px; flex: 0 0 7px; border-radius: 50%; background: #49c982; box-shadow: 0 0 0 4px color-mix(in srgb, #49c982 13%, transparent); }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 31px; }
 .button { display: inline-flex; align-items: center; justify-content: center; gap: 23px; border-radius: 6px; border: 1px solid var(--line); padding: 12px 18px; font-size: 12px; font-weight: 600; transition: background .2s, transform .2s, border-color .2s; }
 .button:hover { transform: translateY(-2px); }
@@ -146,10 +148,9 @@ body.portfolio { margin: 0; background: var(--page); color: var(--ink); font-fam
 .experience-count { position: absolute; left: 0; top: 2px; font: 10px ui-monospace, monospace; color: var(--violet); }
 .experience-meta > .mini-label { margin: 0 0 10px; }
 .experience-company { display: flex; align-items: center; gap: 14px; }
-.company-logo { display: block; width: 42px; height: 42px; padding: 7px; object-fit: contain; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
+.company-logo { display: block; width: 42px; height: 42px; padding: 7px; object-fit: contain; border: 1px solid var(--line); border-radius: 8px; background: #fff; }
 .company-logo-imss { padding: 5px; }
-.company-logo-vml { width: 42px; height: 42px; padding: 3px; border-radius: 50%; background: #000; }
-.company-logo-consorcio { width: 42px; height: 42px; padding: 3px; border-radius: 50%; background: #fff; }
+.company-logo-vml, .company-logo-consorcio { padding: 4px; border-radius: 50%; }
 .experience-meta h3 { margin: 0; font-size: 23px; letter-spacing: -.6px; font-weight: 500; }
 .experience-detail h4 { font-size: 14px; font-weight: 500; margin: 0 0 8px; }
 .experience-detail > p { font-size: 12px; color: var(--subtle); margin: 0; }
