@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
-  <title>Consorcio Jurídico</title>
-  <rect width="128" height="128" rx="24" fill="#111014"/>
-  <path d="M62 29a30 30 0 1 0 0 60c10 0 18-4 24-12l-9-7c-4 5-9 8-15 8a19 19 0 1 1 0-38c6 0 11 3 15 8l9-7c-6-8-14-12-24-12Z" fill="#a78bfa"/>
-  <path d="M78 41h10c14 0 23 9 23 23s-9 23-23 23H78V76h10c7 0 12-5 12-12s-5-12-12-12H78V41Z" fill="#fff"/>
-</svg>

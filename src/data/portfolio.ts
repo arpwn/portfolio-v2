@@ -86,7 +86,7 @@ export const experience = [
   {
     id: 'experience-vml',
     company: 'VML',
-    logo: '/vml-logo.svg',
+    logo: '/vml-logo.png',
     date: copy('AGO 2026 — NOV 2026', 'AUG 2026 — NOV 2026'),
     role: copy('Web Publisher', 'Web Publisher'),
     description: copy('Publicación web y gestión de contenido para Ford con Adobe Experience Manager.', 'Web publishing and content management for Ford with Adobe Experience Manager.'),
@@ -128,7 +128,7 @@ export const experience = [
   {
     id: 'experience-consorcio',
     company: 'Consorcio Jurídico',
-    logo: '/consorcio-juridico-logo.svg',
+    logo: '/consorcio-juridico-logo.jpg',
     date: copy('SEP 2020 — JUN 2021', 'SEP 2020 — JUN 2021'),
     role: copy('Desarrollador Frontend / Ingeniero de Software', 'Frontend Developer / Software Engineer'),
     description: copy('Interfaces web y móviles para la gestión de solicitudes internas.', 'Web and mobile interfaces for internal request management.'),
